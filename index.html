@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>elec60 — puzzle and strategy games</title>
-<meta name="description" content="elec60 makes small puzzle and strategy games for Android and iPhone.">
+<title>elec60 — games and apps</title>
+<meta name="description" content="elec60 makes small puzzle and strategy games, and a TV remote, for Android and iPhone.">
 <link rel="icon" href="img/elec60.png">
 <style>
   @font-face { font-family: Nunito; font-weight: 600; font-display: swap; src: url(fonts/nunito_semibold.ttf); }
@@ -28,7 +28,8 @@
   .card { position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: 28px; background: var(--card); box-shadow: 0 8px 20px #18142f30; }
   .art { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
   .info { padding: 16px 22px 18px; }
-  h2 { font-weight: 900; font-size: 22px; line-height: 1.2; margin: 0; }
+  h2 { font-weight: 900; font-size: clamp(28px, 4vw, 38px); line-height: 1.1; text-align: center; margin: clamp(44px, 6vw, 68px) 0 clamp(22px, 3vw, 32px); }
+  h3 { font-weight: 900; font-size: 22px; line-height: 1.2; margin: 0; }
   .info p { margin: 4px 0 0; color: var(--muted); }
   .stores { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0 16px 20px; margin-top: auto; }
   .stores > * { display: block; width: 150px; max-width: 100%; }
@@ -41,11 +42,12 @@
   .soon small { display: block; font-weight: 600; font-size: 13px; }
   footer { padding-top: 56px; padding-bottom: 40px; font-size: 14px; text-align: center; }
   footer p { margin: 0 0 8px; }
+  .upcoming { grid-template-columns: repeat(4, minmax(0, 1fr)); } .upcoming .info { padding-inline: 16px; }
   @media (max-width: 760px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 480px) {
     .card { border-radius: 22px; }
     .info { padding: 12px 14px 14px; }
-    h2 { font-size: 19px; }
+    h3 { font-size: 19px; }
     .info p { font-size: 14px; line-height: 1.35; }
     .stores { padding: 0 12px 16px; }
   }
@@ -70,14 +72,14 @@
 </header>
 <main>
   <div class="intro">
-    <h1>All games</h1>
-    <p>Small puzzle and strategy games for Android and iPhone.</p>
+    <h1>All apps</h1>
+    <p>Puzzle games, strategy games and a TV remote for Android and iPhone.</p>
   </div>
   <ul class="grid">
     <li class="card">
       <img class="art" src="img/tangleout.webp" alt="" width="512" height="512">
       <div class="info">
-        <h2>Tangleout</h2>
+        <h3>Tangleout</h3>
         <p>Untangle the threads of light.</p>
       </div>
       <div class="stores">
@@ -88,7 +90,7 @@
     <li class="card">
       <img class="art" src="img/ringtwist.webp" alt="" width="512" height="512">
       <div class="info">
-        <h2>Ring Twist</h2>
+        <h3>Ring Twist</h3>
         <p>Turn. Untangle. Relax.</p>
       </div>
       <div class="stores">
@@ -99,7 +101,7 @@
     <li class="card">
       <img class="art" src="img/picturedrop.webp" alt="" width="512" height="512">
       <div class="info">
-        <h2>Picture Drop</h2>
+        <h3>Picture Drop</h3>
         <p>Swap the tiles. Rebuild the photo.</p>
       </div>
       <div class="stores">
@@ -110,7 +112,7 @@
     <li class="card">
       <img class="art" src="img/sudoku.webp" alt="" width="512" height="512">
       <div class="info">
-        <h2>Sudoku</h2>
+        <h3>Sudoku</h3>
         <p>Daily &amp; Trials.</p>
       </div>
       <div class="stores">
@@ -121,7 +123,7 @@
     <li class="card">
       <img class="art" src="img/fencebox.webp" alt="" width="512" height="512">
       <div class="info">
-        <h2>FenceBox</h2>
+        <h3>FenceBox</h3>
         <p>Dots and boxes, beautifully played.</p>
       </div>
       <div class="stores">
@@ -132,12 +134,59 @@
     <li class="card">
       <img class="art" src="img/dooz.webp" alt="" width="512" height="512">
       <div class="info">
-        <h2>Dooz</h2>
+        <h3>Dooz</h3>
         <p>Five in a row on a 15×15 board.</p>
       </div>
       <div class="stores">
         <span class="soon"><small>Coming soon to</small> App Store</span>
         <a class="google" href="https://play.google.com/store/apps/details?id=io.hmousavi.dooz"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Dooz on Google Play" width="646" height="250"></a>
+      </div>
+    </li>
+  </ul>
+  <h2>Coming soon</h2>
+  <ul class="grid upcoming">
+    <li class="card">
+      <img class="art" src="img/tiledrift.webp" alt="" width="512" height="512">
+      <div class="info">
+        <h3>TileDrift</h3>
+        <p>Match jade mahjong tiles across drifting Kyoto boards.</p>
+      </div>
+      <div class="stores">
+        <span class="soon"><small>Coming soon to</small> App Store</span>
+        <span class="soon"><small>Coming soon to</small> Google Play</span>
+      </div>
+    </li>
+    <li class="card">
+      <img class="art" src="img/bloomstreak.webp" alt="" width="512" height="512">
+      <div class="info">
+        <h3>BloomStreak</h3>
+        <p>Sort wind-chime blossoms into glowing streaks.</p>
+      </div>
+      <div class="stores">
+        <span class="soon"><small>Coming soon to</small> App Store</span>
+        <span class="soon"><small>Coming soon to</small> Google Play</span>
+      </div>
+    </li>
+    <li class="card">
+      <img class="art" src="img/sumito.webp" alt="" width="512" height="512">
+      <div class="info">
+        <h3>Sumito</h3>
+        <p>Push six marbles off the board.</p>
+      </div>
+      <div class="stores">
+        <span class="soon"><small>Coming soon to</small> App Store</span>
+        <span class="soon"><small>Coming soon to</small> Google Play</span>
+      </div>
+    </li>
+    <li class="card">
+      <img class="art" src="img/tv-remote.webp" alt="" width="512" height="512">
+      <div class="info">
+        <h3>TV Remote</h3>
+        <p>Control your smart TV over Wi-Fi.</p>
+      </div>
+      <div class="stores">
+        <span class="soon"><small>Coming soon to</small> App Store</span>
+        <span class="soon"><small>Coming soon to</small> Google Play</span>
       </div>
     </li>
   </ul>
