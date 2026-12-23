@@ -4,6 +4,9 @@ OWNERDOMAIN=elec60.github.io
 # Google AdMob
 google.com, pub-9607329287433289, DIRECT, f08c47fec0942fa0
 
+# Meta Audience Network
+facebook.com, 1778953726697126, DIRECT, c3e20eee3f780d68
+
 # Unity LevelPlay / Unity Ads: the list Unity's dashboard asks for (Monetization > Settings > Organization).
 # Unity changes it from time to time; compare it there before each release.
 unity.com, 163423780, DIRECT, 96cabb5fbdde37a7
